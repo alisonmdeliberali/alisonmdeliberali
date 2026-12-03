@@ -3,7 +3,12 @@
 Gera o painel.svg: um "diagnóstico" bem-humorado do seu perfil no GitHub.
 Só usa a biblioteca padrão do Python. Variáveis de ambiente:
   GH_USER   -> seu usuário (no Actions vem automático do dono do repositório)
-  GH_TOKEN  -> token (no Actions, o GITHUB_TOKEN já basta)
+  GH_TOKEN  -> token (no Actions, o GITHUB_TOKEN já basta para o básico)
+               Para contar também o trabalho em organizações e repositórios
+               privados no relógio biológico, use um token pessoal seu
+               (secret PAINEL_TOKEN, escopos "repo" e "read:org").
+               Para a cidade e o total do ano, basta deixar ligada no perfil a
+               opção "Include private contributions on my profile".
   FUSO      -> fuso horário para o relógio biológico (padrão America/Sao_Paulo)
 """
 import json, os, random, sys, urllib.request
@@ -56,23 +61,39 @@ total_bytes = sum(linguagens.values()) or 1
 top_ling = [(l, b / total_bytes) for l, b in linguagens.most_common(5)]
 
 horas = Counter()
-try:
-    for ev in paginar(f"{API}/users/{USER}/events/public"):
+# Com o token do próprio usuário, /events traz também a atividade em
+# organizações e repositórios privados; sem ele, devolve só a pública.
+eventos_privados = 0
+for pagina in range(1, 4):  # a API guarda no máximo 300 eventos
+    try:
+        lote = req(f"{API}/users/{USER}/events?per_page=100&page={pagina}")
+    except Exception:
+        break
+    for ev in lote:
+        if ev.get("actor", {}).get("login", "").lower() != USER.lower():
+            continue
         if ev["type"] in ("PushEvent", "PullRequestEvent", "IssuesEvent", "CreateEvent"):
             quando = datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00"))
             horas[quando.astimezone(FUSO).hour] += 1
-except Exception:
-    pass
+            eventos_privados += not ev.get("public", True)
+    if len(lote) < 100:
+        break
+print(f"Relógio biológico: {sum(horas.values())} eventos ({eventos_privados} de organizações/privados)")
 
 commits_ano, seq_atual, seq_max, dia_fav = None, 0, 0, None
 semanas = []  # (data de início, contribuições) das últimas semanas
 if TOKEN:
     try:
         q = """query($u:String!){user(login:$u){contributionsCollection{
-              totalCommitContributions contributionCalendar{weeks{contributionDays{
+              totalCommitContributions restrictedContributionsCount contributionCalendar{weeks{contributionDays{
               date contributionCount weekday}}}}}}"""
         cc = req(f"{API}/graphql", {"query": q, "variables": {"u": USER}})["data"]["user"]["contributionsCollection"]
-        commits_ano = cc["totalCommitContributions"]
+        # totalCommitContributions só enxerga o que o token pode ver (na prática,
+        # repositórios públicos). O trabalho em organizações e repositórios
+        # privados chega em restrictedContributionsCount, e precisa ser somado.
+        restritas = cc.get("restrictedContributionsCount") or 0
+        commits_ano = cc["totalCommitContributions"] + restritas
+        print(f"Contribuições no ano: {commits_ano} ({restritas} de organizações/privados)")
         semanas_api = cc["contributionCalendar"]["weeks"]
         semanas = [(w["contributionDays"][0]["date"], sum(d["contributionCount"] for d in w["contributionDays"]))
                    for w in semanas_api][-16:]
@@ -152,7 +173,7 @@ FRASE_DIA = {0: "Code no domingo? Respeito.", 1: "Começa a semana com tudo.", 5
 
 linhas = []
 if commits_ano is not None:
-    linhas.append(("Commits este ano", f"{commits_ano:,}".replace(",", "."), f"≈ {commits_ano // 2} cafés consumidos (ciência duvidosa)."))
+    linhas.append(("Contribuições no ano", f"{commits_ano:,}".replace(",", "."), f"≈ {commits_ano // 2} cafés consumidos (ciência duvidosa)."))
     linhas.append(("Sequência atual", f"{seq_atual} dias", f"{frase_seq(seq_atual)} Recorde: {seq_max}."))
 linhas.append(("Estrelas recebidas", str(estrelas), frase_estrelas(estrelas)))
 if xodo and xodo["stargazers_count"]:

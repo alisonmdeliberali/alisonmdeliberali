@@ -23,7 +23,9 @@ jobs:
       - name: Gerar painel.svg
         env:
           GH_USER: ${{ github.repository_owner }}
-          # Usa o token pessoal se você criar o secret PAINEL_TOKEN; senão, o padrão do Actions
+          # Usa o token pessoal se você criar o secret PAINEL_TOKEN; senão, o padrão do Actions.
+          # O token pessoal (clássico, escopos "repo" e "read:org") é o que deixa o relógio
+          # biológico enxergar commits em organizações e repositórios privados.
           GH_TOKEN: ${{ secrets.PAINEL_TOKEN || secrets.GITHUB_TOKEN }}
           FUSO: America/Sao_Paulo
         run: python scripts/gerar_painel.py
