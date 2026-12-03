@@ -14,7 +14,7 @@
 </style>
 <rect width="840" height="746" rx="16" style="fill:var(--fundo)"/>
 <text x="32" y="50" class="titulo">Diagnóstico de Alison M Deliberali</text>
-<text x="32" y="74" class="p suave">Laudo emitido em 03/12/2026 às 03h33 por um robô que não toma café</text>
+<text x="32" y="74" class="p suave">Laudo emitido em 03/12/2026 às 03h40 por um robô que não toma café</text>
 <style>
   .estrela{fill:#fff;animation:brilho 3s ease-in-out infinite}
   @keyframes brilho{0%,100%{opacity:.2}50%{opacity:1}}
@@ -350,38 +350,38 @@
 </g></g>
 <g transform="translate(0,234)">
 <rect x="32" y="96" width="300" height="280" rx="12" style="fill:var(--cartao);stroke:var(--linha)"/>
-<text x="52" y="150" style="font-size:40px">☀️</text>
-<text x="52" y="188" class="persona">Madrugador produtivo</text>
-<text x="52" y="212" class="p suave">Pico às 5h. Commita antes do café</text>
-<text x="52" y="229" class="p suave">esfriar.</text>
+<text x="52" y="150" style="font-size:40px">🌙</text>
+<text x="52" y="188" class="persona">Coruja do código</text>
+<text x="52" y="212" class="p suave">Pico às 23h. O melhor código nasce</text>
+<text x="52" y="229" class="p suave">depois da janta.</text>
 <text x="52" y="262" class="rotulo">Prescrição</text>
-<text x="52" y="282" class="p">Manter o ritmo e</text>
-<text x="52" y="299" class="p">não marcar reunião às 7h.</text>
+<text x="52" y="282" class="p">Dormir antes das 2h.</text>
+<text x="52" y="299" class="p">(Provavelmente será ignorada.)</text>
 <text x="52" y="330" class="rotulo">Relógio biológico (0h → 23h)</text>
-<rect x="52" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="63" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="74" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="85" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="96" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="107" y="340.0" width="8" height="18.0" rx="2" style="fill:#2F6FEB;opacity:1"/>
-<rect x="118" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="52" y="348.7" width="8" height="9.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="63" y="354.6" width="8" height="3.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="74" y="355.7" width="8" height="2.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="85" y="351.5" width="8" height="6.5" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="96" y="355.3" width="8" height="2.7" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="107" y="353.2" width="8" height="4.8" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="118" y="355.7" width="8" height="2.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="129" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="140" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="151" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="151" y="353.9" width="8" height="4.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="162" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="173" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="184" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="195" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="206" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="217" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="228" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="239" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="250" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="261" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="272" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="283" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="294" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="305" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="173" y="355.0" width="8" height="3.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="184" y="354.3" width="8" height="3.7" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="195" y="352.9" width="8" height="5.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="206" y="353.9" width="8" height="4.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="217" y="353.9" width="8" height="4.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="228" y="351.8" width="8" height="6.2" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="239" y="345.6" width="8" height="12.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="250" y="355.0" width="8" height="3.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="261" y="350.1" width="8" height="7.9" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="272" y="355.7" width="8" height="2.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="283" y="353.9" width="8" height="4.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="294" y="352.9" width="8" height="5.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="305" y="340.0" width="8" height="18.0" rx="2" style="fill:#2F6FEB;opacity:1"/>
 <text x="360" y="112" class="rotulo">Contribuições no ano</text>
 <text x="360" y="136" class="valor">917</text>
 <text x="520" y="134" class="p suave">≈ 458 cafés consumidos (ciência duvidosa).</text>
