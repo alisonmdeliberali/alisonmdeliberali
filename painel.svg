@@ -14,7 +14,7 @@
 </style>
 <rect width="840" height="746" rx="16" style="fill:var(--fundo)"/>
 <text x="32" y="50" class="titulo">Diagnóstico de Alison M Deliberali</text>
-<text x="32" y="74" class="p suave">Laudo emitido em 29/12/2026 às 13h52 por um robô que não toma café</text>
+<text x="32" y="74" class="p suave">Laudo emitido em 30/12/2026 às 15h19 por um robô que não toma café</text>
 <style>
   .estrela{fill:#fff;animation:brilho 3s ease-in-out infinite}
   @keyframes brilho{0%,100%{opacity:.2}50%{opacity:1}}
@@ -98,12 +98,12 @@
 <rect class="janela" x="107.8" y="165.0" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:7.5s"/>
 </g>
 <g class="">
-<polygon points="158.99124999999998,154.59636363636363 168.56637499999997,148.85128863636365 168.56637499999997,170.25492500000001 158.99124999999998,176" style="fill:var(--lado)"/>
-<polygon points="131.63375,154.59636363636363 141.20887499999998,148.85128863636365 168.56637499999997,148.85128863636365 158.99124999999998,154.59636363636363" style="fill:var(--teto)"/>
-<rect x="131.6" y="154.6" width="27.4" height="21.4" style="fill:var(--predio)"/>
-<rect class="apagada" x="133.7" y="161.6" width="5" height="6" rx="1"/>
-<rect class="janela" x="142.8" y="161.6" width="5" height="6" rx="1" style="animation-delay:3.9s;animation-duration:3.0s"/>
-<rect class="janela" x="151.9" y="161.6" width="5" height="6" rx="1" style="animation-delay:0.7s;animation-duration:3.6s"/>
+<polygon points="158.99124999999998,155.87272727272727 168.56637499999997,150.1276522727273 168.56637499999997,170.25492500000001 158.99124999999998,176" style="fill:var(--lado)"/>
+<polygon points="131.63375,155.87272727272727 141.20887499999998,150.1276522727273 168.56637499999997,150.1276522727273 158.99124999999998,155.87272727272727" style="fill:var(--teto)"/>
+<rect x="131.6" y="155.9" width="27.4" height="20.1" style="fill:var(--predio)"/>
+<rect class="apagada" x="133.7" y="162.9" width="5" height="6" rx="1"/>
+<rect class="janela" x="142.8" y="162.9" width="5" height="6" rx="1" style="animation-delay:3.9s;animation-duration:3.0s"/>
+<rect class="janela" x="151.9" y="162.9" width="5" height="6" rx="1" style="animation-delay:0.7s;animation-duration:3.6s"/>
 </g>
 <g class="">
 <polygon points="203.11624999999998,158.0 212.69137499999997,152.25492500000001 212.69137499999997,170.25492500000001 203.11624999999998,176" style="fill:var(--lado)"/>
@@ -122,248 +122,197 @@
 <rect class="apagada" x="240.2" y="165.0" width="5" height="6" rx="1"/>
 </g>
 <g class="">
-<polygon points="291.36625000000004,144.00727272727272 300.94137500000005,138.26219772727273 300.94137500000005,170.25492500000001 291.36625000000004,176" style="fill:var(--lado)"/>
-<polygon points="264.00875,144.00727272727272 273.58387500000003,138.26219772727273 300.94137500000005,138.26219772727273 291.36625000000004,144.00727272727272" style="fill:var(--teto)"/>
-<rect x="264.0" y="144.0" width="27.4" height="32.0" style="fill:var(--predio)"/>
-<rect class="apagada" x="266.1" y="151.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="275.2" y="151.0" width="5" height="6" rx="1" style="animation-delay:4.0s;animation-duration:6.1s"/>
-<rect class="janela" x="284.3" y="151.0" width="5" height="6" rx="1" style="animation-delay:3.0s;animation-duration:5.5s"/>
-<rect class="apagada" x="266.1" y="162.0" width="5" height="6" rx="1"/>
-<rect class="apagada" x="275.2" y="162.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="284.3" y="162.0" width="5" height="6" rx="1" style="animation-delay:0.2s;animation-duration:5.1s"/>
+<polygon points="291.36625000000004,149.25454545454545 300.94137500000005,143.50947045454546 300.94137500000005,170.25492500000001 291.36625000000004,176" style="fill:var(--lado)"/>
+<polygon points="264.00875,149.25454545454545 273.58387500000003,143.50947045454546 300.94137500000005,143.50947045454546 291.36625000000004,149.25454545454545" style="fill:var(--teto)"/>
+<rect x="264.0" y="149.3" width="27.4" height="26.7" style="fill:var(--predio)"/>
+<rect class="apagada" x="266.1" y="156.3" width="5" height="6" rx="1"/>
+<rect class="janela" x="275.2" y="156.3" width="5" height="6" rx="1" style="animation-delay:4.0s;animation-duration:6.1s"/>
+<rect class="janela" x="284.3" y="156.3" width="5" height="6" rx="1" style="animation-delay:3.0s;animation-duration:5.5s"/>
 </g>
 <g class="">
-<polygon points="335.49125000000004,132.28363636363636 345.06637500000005,126.53856136363636 345.06637500000005,170.25492500000001 335.49125000000004,176" style="fill:var(--lado)"/>
-<polygon points="308.13375,132.28363636363636 317.70887500000003,126.53856136363636 345.06637500000005,126.53856136363636 335.49125000000004,132.28363636363636" style="fill:var(--teto)"/>
-<rect x="308.1" y="132.3" width="27.4" height="43.7" style="fill:var(--predio)"/>
-<rect class="janela" x="310.2" y="139.3" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:6.0s"/>
-<rect class="apagada" x="319.3" y="139.3" width="5" height="6" rx="1"/>
-<rect class="janela" x="328.4" y="139.3" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:6.6s"/>
-<rect class="janela" x="310.2" y="150.3" width="5" height="6" rx="1" style="animation-delay:4.3s;animation-duration:3.6s"/>
-<rect class="apagada" x="319.3" y="150.3" width="5" height="6" rx="1"/>
-<rect class="janela" x="328.4" y="150.3" width="5" height="6" rx="1" style="animation-delay:4.8s;animation-duration:3.4s"/>
-<rect class="janela" x="310.2" y="161.3" width="5" height="6" rx="1" style="animation-delay:4.6s;animation-duration:4.8s"/>
-<rect class="janela" x="319.3" y="161.3" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:5.3s"/>
-<rect class="apagada" x="328.4" y="161.3" width="5" height="6" rx="1"/>
+<polygon points="335.49125000000004,141.92727272727274 345.06637500000005,136.18219772727275 345.06637500000005,170.25492500000001 335.49125000000004,176" style="fill:var(--lado)"/>
+<polygon points="308.13375,141.92727272727274 317.70887500000003,136.18219772727275 345.06637500000005,136.18219772727275 335.49125000000004,141.92727272727274" style="fill:var(--teto)"/>
+<rect x="308.1" y="141.9" width="27.4" height="34.1" style="fill:var(--predio)"/>
+<rect class="apagada" x="310.2" y="148.9" width="5" height="6" rx="1"/>
+<rect class="apagada" x="319.3" y="148.9" width="5" height="6" rx="1"/>
+<rect class="janela" x="328.4" y="148.9" width="5" height="6" rx="1" style="animation-delay:0.2s;animation-duration:5.1s"/>
+<rect class="janela" x="310.2" y="159.9" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:6.0s"/>
+<rect class="apagada" x="319.3" y="159.9" width="5" height="6" rx="1"/>
+<rect class="janela" x="328.4" y="159.9" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:6.6s"/>
 </g>
 <g class="">
-<polygon points="379.61625000000004,102.02909090909091 389.19137500000005,96.28401590909091 389.19137500000005,170.25492500000001 379.61625000000004,176" style="fill:var(--lado)"/>
-<polygon points="352.25875,102.02909090909091 361.83387500000003,96.28401590909091 389.19137500000005,96.28401590909091 379.61625000000004,102.02909090909091" style="fill:var(--teto)"/>
-<rect x="352.3" y="102.0" width="27.4" height="74.0" style="fill:var(--predio)"/>
-<rect class="janela" x="354.3" y="109.0" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:5.6s"/>
-<rect class="apagada" x="363.4" y="109.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="372.6" y="109.0" width="5" height="6" rx="1" style="animation-delay:0.6s;animation-duration:7.9s"/>
-<rect class="janela" x="354.3" y="120.0" width="5" height="6" rx="1" style="animation-delay:3.3s;animation-duration:5.8s"/>
-<rect class="apagada" x="363.4" y="120.0" width="5" height="6" rx="1"/>
-<rect class="apagada" x="372.6" y="120.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="354.3" y="131.0" width="5" height="6" rx="1" style="animation-delay:2.3s;animation-duration:7.1s"/>
-<rect class="janela" x="363.4" y="131.0" width="5" height="6" rx="1" style="animation-delay:1.8s;animation-duration:5.0s"/>
-<rect class="janela" x="372.6" y="131.0" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:3.7s"/>
-<rect class="janela" x="354.3" y="142.0" width="5" height="6" rx="1" style="animation-delay:3.1s;animation-duration:6.0s"/>
-<rect class="apagada" x="363.4" y="142.0" width="5" height="6" rx="1"/>
-<rect class="apagada" x="372.6" y="142.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="354.3" y="153.0" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:4.8s"/>
-<rect class="apagada" x="363.4" y="153.0" width="5" height="6" rx="1"/>
-<rect class="apagada" x="372.6" y="153.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="354.3" y="164.0" width="5" height="6" rx="1" style="animation-delay:3.7s;animation-duration:7.0s"/>
-<rect class="janela" x="363.4" y="164.0" width="5" height="6" rx="1" style="animation-delay:3.9s;animation-duration:4.3s"/>
-<rect class="janela" x="372.6" y="164.0" width="5" height="6" rx="1" style="animation-delay:3.3s;animation-duration:7.3s"/>
+<polygon points="379.61625000000004,123.01818181818182 389.19137500000005,117.27310681818182 389.19137500000005,170.25492500000001 379.61625000000004,176" style="fill:var(--lado)"/>
+<polygon points="352.25875,123.01818181818182 361.83387500000003,117.27310681818182 389.19137500000005,117.27310681818182 379.61625000000004,123.01818181818182" style="fill:var(--teto)"/>
+<rect x="352.3" y="123.0" width="27.4" height="53.0" style="fill:var(--predio)"/>
+<rect class="janela" x="354.3" y="130.0" width="5" height="6" rx="1" style="animation-delay:4.3s;animation-duration:3.6s"/>
+<rect class="apagada" x="363.4" y="130.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="372.6" y="130.0" width="5" height="6" rx="1" style="animation-delay:4.8s;animation-duration:3.4s"/>
+<rect class="janela" x="354.3" y="141.0" width="5" height="6" rx="1" style="animation-delay:4.6s;animation-duration:4.8s"/>
+<rect class="janela" x="363.4" y="141.0" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:5.3s"/>
+<rect class="apagada" x="372.6" y="141.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="354.3" y="152.0" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:5.6s"/>
+<rect class="apagada" x="363.4" y="152.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="372.6" y="152.0" width="5" height="6" rx="1" style="animation-delay:0.6s;animation-duration:7.9s"/>
+<rect class="janela" x="354.3" y="163.0" width="5" height="6" rx="1" style="animation-delay:3.3s;animation-duration:5.8s"/>
+<rect class="apagada" x="363.4" y="163.0" width="5" height="6" rx="1"/>
+<rect class="apagada" x="372.6" y="163.0" width="5" height="6" rx="1"/>
 </g>
 <g class="">
-<polygon points="423.74125000000004,104.67636363636365 433.31637500000005,98.93128863636365 433.31637500000005,170.25492500000001 423.74125000000004,176" style="fill:var(--lado)"/>
-<polygon points="396.38375,104.67636363636365 405.95887500000003,98.93128863636365 433.31637500000005,98.93128863636365 423.74125000000004,104.67636363636365" style="fill:var(--teto)"/>
-<rect x="396.4" y="104.7" width="27.4" height="71.3" style="fill:var(--predio)"/>
-<rect class="janela" x="398.4" y="111.7" width="5" height="6" rx="1" style="animation-delay:0.3s;animation-duration:7.9s"/>
-<rect class="janela" x="407.6" y="111.7" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:3.3s"/>
-<rect class="janela" x="416.7" y="111.7" width="5" height="6" rx="1" style="animation-delay:2.4s;animation-duration:6.3s"/>
-<rect class="janela" x="398.4" y="122.7" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:4.5s"/>
-<rect class="janela" x="407.6" y="122.7" width="5" height="6" rx="1" style="animation-delay:0.3s;animation-duration:6.3s"/>
-<rect class="apagada" x="416.7" y="122.7" width="5" height="6" rx="1"/>
-<rect class="janela" x="398.4" y="133.7" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:7.9s"/>
-<rect class="apagada" x="407.6" y="133.7" width="5" height="6" rx="1"/>
-<rect class="apagada" x="416.7" y="133.7" width="5" height="6" rx="1"/>
-<rect class="apagada" x="398.4" y="144.7" width="5" height="6" rx="1"/>
-<rect class="janela" x="407.6" y="144.7" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:6.8s"/>
-<rect class="janela" x="416.7" y="144.7" width="5" height="6" rx="1" style="animation-delay:0.7s;animation-duration:8.0s"/>
-<rect class="janela" x="398.4" y="155.7" width="5" height="6" rx="1" style="animation-delay:1.1s;animation-duration:5.0s"/>
-<rect class="janela" x="407.6" y="155.7" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:6.9s"/>
-<rect class="janela" x="416.7" y="155.7" width="5" height="6" rx="1" style="animation-delay:4.1s;animation-duration:3.0s"/>
-<rect class="janela" x="398.4" y="166.7" width="5" height="6" rx="1" style="animation-delay:1.0s;animation-duration:6.0s"/>
-<rect class="apagada" x="407.6" y="166.7" width="5" height="6" rx="1"/>
-<rect class="apagada" x="416.7" y="166.7" width="5" height="6" rx="1"/>
+<polygon points="423.74125000000004,124.67272727272727 433.31637500000005,118.92765227272727 433.31637500000005,170.25492500000001 423.74125000000004,176" style="fill:var(--lado)"/>
+<polygon points="396.38375,124.67272727272727 405.95887500000003,118.92765227272727 433.31637500000005,118.92765227272727 423.74125000000004,124.67272727272727" style="fill:var(--teto)"/>
+<rect x="396.4" y="124.7" width="27.4" height="51.3" style="fill:var(--predio)"/>
+<rect class="janela" x="398.4" y="131.7" width="5" height="6" rx="1" style="animation-delay:2.3s;animation-duration:7.1s"/>
+<rect class="janela" x="407.6" y="131.7" width="5" height="6" rx="1" style="animation-delay:1.8s;animation-duration:5.0s"/>
+<rect class="janela" x="416.7" y="131.7" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:3.7s"/>
+<rect class="janela" x="398.4" y="142.7" width="5" height="6" rx="1" style="animation-delay:3.1s;animation-duration:6.0s"/>
+<rect class="apagada" x="407.6" y="142.7" width="5" height="6" rx="1"/>
+<rect class="apagada" x="416.7" y="142.7" width="5" height="6" rx="1"/>
+<rect class="janela" x="398.4" y="153.7" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:4.8s"/>
+<rect class="apagada" x="407.6" y="153.7" width="5" height="6" rx="1"/>
+<rect class="apagada" x="416.7" y="153.7" width="5" height="6" rx="1"/>
+<rect class="janela" x="398.4" y="164.7" width="5" height="6" rx="1" style="animation-delay:3.7s;animation-duration:7.0s"/>
+<rect class="janela" x="407.6" y="164.7" width="5" height="6" rx="1" style="animation-delay:3.9s;animation-duration:4.3s"/>
+<rect class="janela" x="416.7" y="164.7" width="5" height="6" rx="1" style="animation-delay:3.3s;animation-duration:7.3s"/>
 </g>
 <g class="">
-<polygon points="467.86625000000004,58.53818181818181 477.44137500000005,52.79310681818181 477.44137500000005,170.25492500000001 467.86625000000004,176" style="fill:var(--lado)"/>
-<polygon points="440.50875,58.53818181818181 450.08387500000003,52.79310681818181 477.44137500000005,52.79310681818181 467.86625000000004,58.53818181818181" style="fill:var(--teto)"/>
-<rect x="440.5" y="58.5" width="27.4" height="117.5" style="fill:var(--predio)"/>
-<rect class="janela" x="442.6" y="65.5" width="5" height="6" rx="1" style="animation-delay:4.8s;animation-duration:7.0s"/>
-<rect class="janela" x="451.7" y="65.5" width="5" height="6" rx="1" style="animation-delay:2.1s;animation-duration:4.5s"/>
-<rect class="apagada" x="460.8" y="65.5" width="5" height="6" rx="1"/>
-<rect class="janela" x="442.6" y="76.5" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:7.4s"/>
-<rect class="apagada" x="451.7" y="76.5" width="5" height="6" rx="1"/>
-<rect class="apagada" x="460.8" y="76.5" width="5" height="6" rx="1"/>
-<rect class="janela" x="442.6" y="87.5" width="5" height="6" rx="1" style="animation-delay:1.4s;animation-duration:5.5s"/>
-<rect class="janela" x="451.7" y="87.5" width="5" height="6" rx="1" style="animation-delay:0.4s;animation-duration:5.6s"/>
-<rect class="janela" x="460.8" y="87.5" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:5.4s"/>
-<rect class="janela" x="442.6" y="98.5" width="5" height="6" rx="1" style="animation-delay:4.5s;animation-duration:4.3s"/>
-<rect class="janela" x="451.7" y="98.5" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:4.2s"/>
-<rect class="janela" x="460.8" y="98.5" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:4.8s"/>
-<rect class="janela" x="442.6" y="109.5" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:7.4s"/>
-<rect class="apagada" x="451.7" y="109.5" width="5" height="6" rx="1"/>
-<rect class="janela" x="460.8" y="109.5" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:6.6s"/>
-<rect class="janela" x="442.6" y="120.5" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:4.8s"/>
-<rect class="janela" x="451.7" y="120.5" width="5" height="6" rx="1" style="animation-delay:2.6s;animation-duration:7.8s"/>
-<rect class="janela" x="460.8" y="120.5" width="5" height="6" rx="1" style="animation-delay:1.8s;animation-duration:6.9s"/>
-<rect class="janela" x="442.6" y="131.5" width="5" height="6" rx="1" style="animation-delay:4.4s;animation-duration:7.0s"/>
-<rect class="janela" x="451.7" y="131.5" width="5" height="6" rx="1" style="animation-delay:1.5s;animation-duration:7.9s"/>
-<rect class="apagada" x="460.8" y="131.5" width="5" height="6" rx="1"/>
-<rect class="janela" x="442.6" y="142.5" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:3.3s"/>
-<rect class="apagada" x="451.7" y="142.5" width="5" height="6" rx="1"/>
-<rect class="janela" x="460.8" y="142.5" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:4.7s"/>
-<rect class="apagada" x="442.6" y="153.5" width="5" height="6" rx="1"/>
-<rect class="apagada" x="451.7" y="153.5" width="5" height="6" rx="1"/>
-<rect class="janela" x="460.8" y="153.5" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:4.3s"/>
-<rect class="janela" x="442.6" y="164.5" width="5" height="6" rx="1" style="animation-delay:0.5s;animation-duration:6.5s"/>
-<rect class="janela" x="451.7" y="164.5" width="5" height="6" rx="1" style="animation-delay:1.1s;animation-duration:4.2s"/>
-<rect class="janela" x="460.8" y="164.5" width="5" height="6" rx="1" style="animation-delay:2.4s;animation-duration:5.2s"/>
+<polygon points="467.86625000000004,95.83636363636364 477.44137500000005,90.09128863636364 477.44137500000005,170.25492500000001 467.86625000000004,176" style="fill:var(--lado)"/>
+<polygon points="440.50875,95.83636363636364 450.08387500000003,90.09128863636364 477.44137500000005,90.09128863636364 467.86625000000004,95.83636363636364" style="fill:var(--teto)"/>
+<rect x="440.5" y="95.8" width="27.4" height="80.2" style="fill:var(--predio)"/>
+<rect class="janela" x="442.6" y="102.8" width="5" height="6" rx="1" style="animation-delay:0.3s;animation-duration:7.9s"/>
+<rect class="janela" x="451.7" y="102.8" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:3.3s"/>
+<rect class="janela" x="460.8" y="102.8" width="5" height="6" rx="1" style="animation-delay:2.4s;animation-duration:6.3s"/>
+<rect class="janela" x="442.6" y="113.8" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:4.5s"/>
+<rect class="janela" x="451.7" y="113.8" width="5" height="6" rx="1" style="animation-delay:0.3s;animation-duration:6.3s"/>
+<rect class="apagada" x="460.8" y="113.8" width="5" height="6" rx="1"/>
+<rect class="janela" x="442.6" y="124.8" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:7.9s"/>
+<rect class="apagada" x="451.7" y="124.8" width="5" height="6" rx="1"/>
+<rect class="apagada" x="460.8" y="124.8" width="5" height="6" rx="1"/>
+<rect class="apagada" x="442.6" y="135.8" width="5" height="6" rx="1"/>
+<rect class="janela" x="451.7" y="135.8" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:6.8s"/>
+<rect class="janela" x="460.8" y="135.8" width="5" height="6" rx="1" style="animation-delay:0.7s;animation-duration:8.0s"/>
+<rect class="janela" x="442.6" y="146.8" width="5" height="6" rx="1" style="animation-delay:1.1s;animation-duration:5.0s"/>
+<rect class="janela" x="451.7" y="146.8" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:6.9s"/>
+<rect class="janela" x="460.8" y="146.8" width="5" height="6" rx="1" style="animation-delay:4.1s;animation-duration:3.0s"/>
+<rect class="janela" x="442.6" y="157.8" width="5" height="6" rx="1" style="animation-delay:1.0s;animation-duration:6.0s"/>
+<rect class="apagada" x="451.7" y="157.8" width="5" height="6" rx="1"/>
+<rect class="apagada" x="460.8" y="157.8" width="5" height="6" rx="1"/>
 </g>
 <g class="">
-<polygon points="511.99125000000004,96.73454545454545 521.566375,90.98947045454545 521.566375,170.25492500000001 511.99125000000004,176" style="fill:var(--lado)"/>
-<polygon points="484.63375,96.73454545454545 494.20887500000003,90.98947045454545 521.566375,90.98947045454545 511.99125000000004,96.73454545454545" style="fill:var(--teto)"/>
-<rect x="484.6" y="96.7" width="27.4" height="79.3" style="fill:var(--predio)"/>
-<rect class="janela" x="486.7" y="103.7" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:7.1s"/>
-<rect class="janela" x="495.8" y="103.7" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:7.5s"/>
-<rect class="janela" x="504.9" y="103.7" width="5" height="6" rx="1" style="animation-delay:0.9s;animation-duration:4.1s"/>
-<rect class="apagada" x="486.7" y="114.7" width="5" height="6" rx="1"/>
-<rect class="janela" x="495.8" y="114.7" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:7.3s"/>
-<rect class="janela" x="504.9" y="114.7" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:6.1s"/>
-<rect class="apagada" x="486.7" y="125.7" width="5" height="6" rx="1"/>
-<rect class="janela" x="495.8" y="125.7" width="5" height="6" rx="1" style="animation-delay:3.1s;animation-duration:5.8s"/>
-<rect class="apagada" x="504.9" y="125.7" width="5" height="6" rx="1"/>
-<rect class="janela" x="486.7" y="136.7" width="5" height="6" rx="1" style="animation-delay:5.0s;animation-duration:7.7s"/>
-<rect class="janela" x="495.8" y="136.7" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:6.5s"/>
-<rect class="janela" x="504.9" y="136.7" width="5" height="6" rx="1" style="animation-delay:1.5s;animation-duration:5.5s"/>
-<rect class="janela" x="486.7" y="147.7" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:4.6s"/>
-<rect class="janela" x="495.8" y="147.7" width="5" height="6" rx="1" style="animation-delay:0.8s;animation-duration:8.0s"/>
-<rect class="janela" x="504.9" y="147.7" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:6.0s"/>
-<rect class="janela" x="486.7" y="158.7" width="5" height="6" rx="1" style="animation-delay:3.5s;animation-duration:3.2s"/>
-<rect class="janela" x="495.8" y="158.7" width="5" height="6" rx="1" style="animation-delay:1.9s;animation-duration:7.0s"/>
-<rect class="janela" x="504.9" y="158.7" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:3.0s"/>
+<polygon points="511.99125000000004,119.70909090909092 521.566375,113.96401590909092 521.566375,170.25492500000001 511.99125000000004,176" style="fill:var(--lado)"/>
+<polygon points="484.63375,119.70909090909092 494.20887500000003,113.96401590909092 521.566375,113.96401590909092 511.99125000000004,119.70909090909092" style="fill:var(--teto)"/>
+<rect x="484.6" y="119.7" width="27.4" height="56.3" style="fill:var(--predio)"/>
+<rect class="janela" x="486.7" y="126.7" width="5" height="6" rx="1" style="animation-delay:4.8s;animation-duration:7.0s"/>
+<rect class="janela" x="495.8" y="126.7" width="5" height="6" rx="1" style="animation-delay:2.1s;animation-duration:4.5s"/>
+<rect class="apagada" x="504.9" y="126.7" width="5" height="6" rx="1"/>
+<rect class="janela" x="486.7" y="137.7" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:7.4s"/>
+<rect class="apagada" x="495.8" y="137.7" width="5" height="6" rx="1"/>
+<rect class="apagada" x="504.9" y="137.7" width="5" height="6" rx="1"/>
+<rect class="janela" x="486.7" y="148.7" width="5" height="6" rx="1" style="animation-delay:1.4s;animation-duration:5.5s"/>
+<rect class="janela" x="495.8" y="148.7" width="5" height="6" rx="1" style="animation-delay:0.4s;animation-duration:5.6s"/>
+<rect class="janela" x="504.9" y="148.7" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:5.4s"/>
+<rect class="janela" x="486.7" y="159.7" width="5" height="6" rx="1" style="animation-delay:4.5s;animation-duration:4.3s"/>
+<rect class="janela" x="495.8" y="159.7" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:4.2s"/>
+<rect class="janela" x="504.9" y="159.7" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:4.8s"/>
 </g>
 <g class="">
-<polygon points="556.1162499999999,106.18909090909091 565.6913749999999,100.44401590909091 565.6913749999999,170.25492500000001 556.1162499999999,176" style="fill:var(--lado)"/>
-<polygon points="528.75875,106.18909090909091 538.3338749999999,100.44401590909091 565.6913749999999,100.44401590909091 556.1162499999999,106.18909090909091" style="fill:var(--teto)"/>
-<rect x="528.8" y="106.2" width="27.4" height="69.8" style="fill:var(--predio)"/>
-<rect class="janela" x="530.8" y="113.2" width="5" height="6" rx="1" style="animation-delay:1.1s;animation-duration:3.8s"/>
-<rect class="janela" x="539.9" y="113.2" width="5" height="6" rx="1" style="animation-delay:2.9s;animation-duration:4.6s"/>
-<rect class="janela" x="549.1" y="113.2" width="5" height="6" rx="1" style="animation-delay:3.8s;animation-duration:7.7s"/>
-<rect class="apagada" x="530.8" y="124.2" width="5" height="6" rx="1"/>
-<rect class="janela" x="539.9" y="124.2" width="5" height="6" rx="1" style="animation-delay:2.1s;animation-duration:3.5s"/>
-<rect class="janela" x="549.1" y="124.2" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:4.5s"/>
-<rect class="janela" x="530.8" y="135.2" width="5" height="6" rx="1" style="animation-delay:1.0s;animation-duration:6.6s"/>
-<rect class="janela" x="539.9" y="135.2" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:7.3s"/>
-<rect class="janela" x="549.1" y="135.2" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:4.4s"/>
-<rect class="janela" x="530.8" y="146.2" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:5.5s"/>
-<rect class="janela" x="539.9" y="146.2" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:5.1s"/>
-<rect class="apagada" x="549.1" y="146.2" width="5" height="6" rx="1"/>
-<rect class="janela" x="530.8" y="157.2" width="5" height="6" rx="1" style="animation-delay:4.5s;animation-duration:5.6s"/>
-<rect class="janela" x="539.9" y="157.2" width="5" height="6" rx="1" style="animation-delay:3.3s;animation-duration:6.8s"/>
-<rect class="janela" x="549.1" y="157.2" width="5" height="6" rx="1" style="animation-delay:0.2s;animation-duration:7.7s"/>
+<polygon points="556.1162499999999,125.61818181818182 565.6913749999999,119.87310681818182 565.6913749999999,170.25492500000001 556.1162499999999,176" style="fill:var(--lado)"/>
+<polygon points="528.75875,125.61818181818182 538.3338749999999,119.87310681818182 565.6913749999999,119.87310681818182 556.1162499999999,125.61818181818182" style="fill:var(--teto)"/>
+<rect x="528.8" y="125.6" width="27.4" height="50.4" style="fill:var(--predio)"/>
+<rect class="janela" x="530.8" y="132.6" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:7.4s"/>
+<rect class="apagada" x="539.9" y="132.6" width="5" height="6" rx="1"/>
+<rect class="janela" x="549.1" y="132.6" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:6.6s"/>
+<rect class="janela" x="530.8" y="143.6" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:4.8s"/>
+<rect class="janela" x="539.9" y="143.6" width="5" height="6" rx="1" style="animation-delay:2.6s;animation-duration:7.8s"/>
+<rect class="janela" x="549.1" y="143.6" width="5" height="6" rx="1" style="animation-delay:1.8s;animation-duration:6.9s"/>
+<rect class="janela" x="530.8" y="154.6" width="5" height="6" rx="1" style="animation-delay:4.4s;animation-duration:7.0s"/>
+<rect class="janela" x="539.9" y="154.6" width="5" height="6" rx="1" style="animation-delay:1.5s;animation-duration:7.9s"/>
+<rect class="apagada" x="549.1" y="154.6" width="5" height="6" rx="1"/>
+<rect class="janela" x="530.8" y="165.6" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:3.3s"/>
+<rect class="apagada" x="539.9" y="165.6" width="5" height="6" rx="1"/>
+<rect class="janela" x="549.1" y="165.6" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:4.7s"/>
 </g>
 <g class="">
-<polygon points="600.2412499999999,123.58545454545455 609.8163749999999,117.84037954545455 609.8163749999999,170.25492500000001 600.2412499999999,176" style="fill:var(--lado)"/>
-<polygon points="572.88375,123.58545454545455 582.4588749999999,117.84037954545455 609.8163749999999,117.84037954545455 600.2412499999999,123.58545454545455" style="fill:var(--teto)"/>
-<rect x="572.9" y="123.6" width="27.4" height="52.4" style="fill:var(--predio)"/>
-<rect class="janela" x="574.9" y="130.6" width="5" height="6" rx="1" style="animation-delay:1.4s;animation-duration:4.9s"/>
-<rect class="janela" x="584.1" y="130.6" width="5" height="6" rx="1" style="animation-delay:0.7s;animation-duration:8.0s"/>
-<rect class="apagada" x="593.2" y="130.6" width="5" height="6" rx="1"/>
-<rect class="janela" x="574.9" y="141.6" width="5" height="6" rx="1" style="animation-delay:1.9s;animation-duration:7.5s"/>
-<rect class="janela" x="584.1" y="141.6" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:7.7s"/>
-<rect class="janela" x="593.2" y="141.6" width="5" height="6" rx="1" style="animation-delay:4.7s;animation-duration:3.2s"/>
-<rect class="apagada" x="574.9" y="152.6" width="5" height="6" rx="1"/>
-<rect class="apagada" x="584.1" y="152.6" width="5" height="6" rx="1"/>
-<rect class="janela" x="593.2" y="152.6" width="5" height="6" rx="1" style="animation-delay:4.3s;animation-duration:5.8s"/>
-<rect class="janela" x="574.9" y="163.6" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:7.5s"/>
-<rect class="janela" x="584.1" y="163.6" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:7.9s"/>
-<rect class="janela" x="593.2" y="163.6" width="5" height="6" rx="1" style="animation-delay:0.8s;animation-duration:6.9s"/>
+<polygon points="600.2412499999999,136.4909090909091 609.8163749999999,130.7458340909091 609.8163749999999,170.25492500000001 600.2412499999999,176" style="fill:var(--lado)"/>
+<polygon points="572.88375,136.4909090909091 582.4588749999999,130.7458340909091 609.8163749999999,130.7458340909091 600.2412499999999,136.4909090909091" style="fill:var(--teto)"/>
+<rect x="572.9" y="136.5" width="27.4" height="39.5" style="fill:var(--predio)"/>
+<rect class="apagada" x="574.9" y="143.5" width="5" height="6" rx="1"/>
+<rect class="apagada" x="584.1" y="143.5" width="5" height="6" rx="1"/>
+<rect class="janela" x="593.2" y="143.5" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:4.3s"/>
+<rect class="janela" x="574.9" y="154.5" width="5" height="6" rx="1" style="animation-delay:0.5s;animation-duration:6.5s"/>
+<rect class="janela" x="584.1" y="154.5" width="5" height="6" rx="1" style="animation-delay:1.1s;animation-duration:4.2s"/>
+<rect class="janela" x="593.2" y="154.5" width="5" height="6" rx="1" style="animation-delay:2.4s;animation-duration:5.2s"/>
+<rect class="janela" x="574.9" y="165.5" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:7.1s"/>
+<rect class="janela" x="584.1" y="165.5" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:7.5s"/>
+<rect class="janela" x="593.2" y="165.5" width="5" height="6" rx="1" style="animation-delay:0.9s;animation-duration:4.1s"/>
 </g>
 <g class="">
-<polygon points="644.3662499999999,120.56 653.9413749999999,114.814925 653.9413749999999,170.25492500000001 644.3662499999999,176" style="fill:var(--lado)"/>
-<polygon points="617.00875,120.56 626.5838749999999,114.814925 653.9413749999999,114.814925 644.3662499999999,120.56" style="fill:var(--teto)"/>
-<rect x="617.0" y="120.6" width="27.4" height="55.4" style="fill:var(--predio)"/>
-<rect class="janela" x="619.1" y="127.6" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:6.4s"/>
-<rect class="janela" x="628.2" y="127.6" width="5" height="6" rx="1" style="animation-delay:1.7s;animation-duration:6.1s"/>
-<rect class="janela" x="637.3" y="127.6" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:4.6s"/>
-<rect class="janela" x="619.1" y="138.6" width="5" height="6" rx="1" style="animation-delay:3.8s;animation-duration:7.9s"/>
-<rect class="janela" x="628.2" y="138.6" width="5" height="6" rx="1" style="animation-delay:1.0s;animation-duration:7.7s"/>
-<rect class="apagada" x="637.3" y="138.6" width="5" height="6" rx="1"/>
-<rect class="janela" x="619.1" y="149.6" width="5" height="6" rx="1" style="animation-delay:1.2s;animation-duration:3.6s"/>
-<rect class="janela" x="628.2" y="149.6" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:7.8s"/>
-<rect class="apagada" x="637.3" y="149.6" width="5" height="6" rx="1"/>
-<rect class="janela" x="619.1" y="160.6" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:3.2s"/>
-<rect class="janela" x="628.2" y="160.6" width="5" height="6" rx="1" style="animation-delay:3.7s;animation-duration:4.9s"/>
-<rect class="janela" x="637.3" y="160.6" width="5" height="6" rx="1" style="animation-delay:4.7s;animation-duration:5.6s"/>
+<polygon points="644.3662499999999,134.6 653.9413749999999,128.854925 653.9413749999999,170.25492500000001 644.3662499999999,176" style="fill:var(--lado)"/>
+<polygon points="617.00875,134.6 626.5838749999999,128.854925 653.9413749999999,128.854925 644.3662499999999,134.6" style="fill:var(--teto)"/>
+<rect x="617.0" y="134.6" width="27.4" height="41.4" style="fill:var(--predio)"/>
+<rect class="apagada" x="619.1" y="141.6" width="5" height="6" rx="1"/>
+<rect class="janela" x="628.2" y="141.6" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:7.3s"/>
+<rect class="janela" x="637.3" y="141.6" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:6.1s"/>
+<rect class="apagada" x="619.1" y="152.6" width="5" height="6" rx="1"/>
+<rect class="janela" x="628.2" y="152.6" width="5" height="6" rx="1" style="animation-delay:3.1s;animation-duration:5.8s"/>
+<rect class="apagada" x="637.3" y="152.6" width="5" height="6" rx="1"/>
+<rect class="janela" x="619.1" y="163.6" width="5" height="6" rx="1" style="animation-delay:5.0s;animation-duration:7.7s"/>
+<rect class="janela" x="628.2" y="163.6" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:6.5s"/>
+<rect class="janela" x="637.3" y="163.6" width="5" height="6" rx="1" style="animation-delay:1.5s;animation-duration:5.5s"/>
 </g>
 <g class="">
-<polygon points="688.4912499999999,84.25454545454545 698.0663749999999,78.50947045454545 698.0663749999999,170.25492500000001 688.4912499999999,176" style="fill:var(--lado)"/>
-<polygon points="661.13375,84.25454545454545 670.7088749999999,78.50947045454545 698.0663749999999,78.50947045454545 688.4912499999999,84.25454545454545" style="fill:var(--teto)"/>
-<rect x="661.1" y="84.3" width="27.4" height="91.7" style="fill:var(--predio)"/>
-<rect class="janela" x="663.2" y="91.3" width="5" height="6" rx="1" style="animation-delay:2.4s;animation-duration:3.5s"/>
-<rect class="janela" x="672.3" y="91.3" width="5" height="6" rx="1" style="animation-delay:0.9s;animation-duration:6.3s"/>
-<rect class="janela" x="681.4" y="91.3" width="5" height="6" rx="1" style="animation-delay:2.7s;animation-duration:7.8s"/>
-<rect class="apagada" x="663.2" y="102.3" width="5" height="6" rx="1"/>
-<rect class="apagada" x="672.3" y="102.3" width="5" height="6" rx="1"/>
-<rect class="janela" x="681.4" y="102.3" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:3.6s"/>
-<rect class="janela" x="663.2" y="113.3" width="5" height="6" rx="1" style="animation-delay:4.0s;animation-duration:3.6s"/>
-<rect class="janela" x="672.3" y="113.3" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:4.7s"/>
-<rect class="janela" x="681.4" y="113.3" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:6.0s"/>
-<rect class="apagada" x="663.2" y="124.3" width="5" height="6" rx="1"/>
-<rect class="janela" x="672.3" y="124.3" width="5" height="6" rx="1" style="animation-delay:4.4s;animation-duration:6.5s"/>
-<rect class="janela" x="681.4" y="124.3" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:3.4s"/>
-<rect class="janela" x="663.2" y="135.3" width="5" height="6" rx="1" style="animation-delay:1.5s;animation-duration:7.4s"/>
-<rect class="janela" x="672.3" y="135.3" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:6.7s"/>
-<rect class="janela" x="681.4" y="135.3" width="5" height="6" rx="1" style="animation-delay:1.4s;animation-duration:6.0s"/>
-<rect class="janela" x="663.2" y="146.3" width="5" height="6" rx="1" style="animation-delay:3.9s;animation-duration:6.1s"/>
-<rect class="janela" x="672.3" y="146.3" width="5" height="6" rx="1" style="animation-delay:4.9s;animation-duration:4.9s"/>
-<rect class="apagada" x="681.4" y="146.3" width="5" height="6" rx="1"/>
-<rect class="janela" x="663.2" y="157.3" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:6.7s"/>
-<rect class="apagada" x="672.3" y="157.3" width="5" height="6" rx="1"/>
-<rect class="janela" x="681.4" y="157.3" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:5.8s"/>
+<polygon points="688.4912499999999,111.9090909090909 698.0663749999999,106.1640159090909 698.0663749999999,170.25492500000001 688.4912499999999,176" style="fill:var(--lado)"/>
+<polygon points="661.13375,111.9090909090909 670.7088749999999,106.1640159090909 698.0663749999999,106.1640159090909 688.4912499999999,111.9090909090909" style="fill:var(--teto)"/>
+<rect x="661.1" y="111.9" width="27.4" height="64.1" style="fill:var(--predio)"/>
+<rect class="janela" x="663.2" y="118.9" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:4.6s"/>
+<rect class="janela" x="672.3" y="118.9" width="5" height="6" rx="1" style="animation-delay:0.8s;animation-duration:8.0s"/>
+<rect class="janela" x="681.4" y="118.9" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:6.0s"/>
+<rect class="janela" x="663.2" y="129.9" width="5" height="6" rx="1" style="animation-delay:3.5s;animation-duration:3.2s"/>
+<rect class="janela" x="672.3" y="129.9" width="5" height="6" rx="1" style="animation-delay:1.9s;animation-duration:7.0s"/>
+<rect class="janela" x="681.4" y="129.9" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:3.0s"/>
+<rect class="janela" x="663.2" y="140.9" width="5" height="6" rx="1" style="animation-delay:1.1s;animation-duration:3.8s"/>
+<rect class="janela" x="672.3" y="140.9" width="5" height="6" rx="1" style="animation-delay:2.9s;animation-duration:4.6s"/>
+<rect class="janela" x="681.4" y="140.9" width="5" height="6" rx="1" style="animation-delay:3.8s;animation-duration:7.7s"/>
+<rect class="apagada" x="663.2" y="151.9" width="5" height="6" rx="1"/>
+<rect class="janela" x="672.3" y="151.9" width="5" height="6" rx="1" style="animation-delay:2.1s;animation-duration:3.5s"/>
+<rect class="janela" x="681.4" y="151.9" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:4.5s"/>
+<rect class="janela" x="663.2" y="162.9" width="5" height="6" rx="1" style="animation-delay:1.0s;animation-duration:6.6s"/>
+<rect class="janela" x="672.3" y="162.9" width="5" height="6" rx="1" style="animation-delay:2.5s;animation-duration:7.3s"/>
+<rect class="janela" x="681.4" y="162.9" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:4.4s"/>
 </g>
 <g class="obra">
 <polygon points="732.6162499999999,54.0 742.1913749999999,48.254925 742.1913749999999,170.25492500000001 732.6162499999999,176" style="fill:#1F55C4"/>
 <polygon points="705.25875,54.0 714.8338749999999,48.254925 742.1913749999999,48.254925 732.6162499999999,54.0" style="fill:#5A8FF2"/>
 <rect x="705.3" y="54.0" width="27.4" height="122.0" style="fill:#2F6FEB"/>
-<rect class="janela" x="707.3" y="61.0" width="5" height="6" rx="1" style="animation-delay:2.9s;animation-duration:3.3s"/>
-<rect class="janela" x="716.4" y="61.0" width="5" height="6" rx="1" style="animation-delay:4.6s;animation-duration:3.3s"/>
-<rect class="janela" x="725.6" y="61.0" width="5" height="6" rx="1" style="animation-delay:4.2s;animation-duration:5.1s"/>
-<rect class="janela" x="707.3" y="72.0" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:7.6s"/>
-<rect class="janela" x="716.4" y="72.0" width="5" height="6" rx="1" style="animation-delay:0.9s;animation-duration:4.9s"/>
-<rect class="janela" x="725.6" y="72.0" width="5" height="6" rx="1" style="animation-delay:5.0s;animation-duration:8.0s"/>
-<rect class="janela" x="707.3" y="83.0" width="5" height="6" rx="1" style="animation-delay:1.2s;animation-duration:6.8s"/>
-<rect class="apagada" x="716.4" y="83.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="725.6" y="83.0" width="5" height="6" rx="1" style="animation-delay:4.9s;animation-duration:3.3s"/>
-<rect class="apagada" x="707.3" y="94.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="716.4" y="94.0" width="5" height="6" rx="1" style="animation-delay:2.3s;animation-duration:6.8s"/>
-<rect class="janela" x="725.6" y="94.0" width="5" height="6" rx="1" style="animation-delay:3.2s;animation-duration:4.5s"/>
-<rect class="janela" x="707.3" y="105.0" width="5" height="6" rx="1" style="animation-delay:4.8s;animation-duration:4.1s"/>
-<rect class="janela" x="716.4" y="105.0" width="5" height="6" rx="1" style="animation-delay:4.9s;animation-duration:4.8s"/>
-<rect class="apagada" x="725.6" y="105.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="707.3" y="116.0" width="5" height="6" rx="1" style="animation-delay:0.1s;animation-duration:7.2s"/>
-<rect class="janela" x="716.4" y="116.0" width="5" height="6" rx="1" style="animation-delay:4.0s;animation-duration:3.9s"/>
-<rect class="janela" x="725.6" y="116.0" width="5" height="6" rx="1" style="animation-delay:2.6s;animation-duration:4.8s"/>
-<rect class="apagada" x="707.3" y="127.0" width="5" height="6" rx="1"/>
-<rect class="apagada" x="716.4" y="127.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="725.6" y="127.0" width="5" height="6" rx="1" style="animation-delay:3.9s;animation-duration:5.3s"/>
-<rect class="janela" x="707.3" y="138.0" width="5" height="6" rx="1" style="animation-delay:0.4s;animation-duration:4.0s"/>
-<rect class="janela" x="716.4" y="138.0" width="5" height="6" rx="1" style="animation-delay:0.0s;animation-duration:7.0s"/>
+<rect class="janela" x="707.3" y="61.0" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:5.5s"/>
+<rect class="janela" x="716.4" y="61.0" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:5.1s"/>
+<rect class="apagada" x="725.6" y="61.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="707.3" y="72.0" width="5" height="6" rx="1" style="animation-delay:4.5s;animation-duration:5.6s"/>
+<rect class="janela" x="716.4" y="72.0" width="5" height="6" rx="1" style="animation-delay:3.3s;animation-duration:6.8s"/>
+<rect class="janela" x="725.6" y="72.0" width="5" height="6" rx="1" style="animation-delay:0.2s;animation-duration:7.7s"/>
+<rect class="janela" x="707.3" y="83.0" width="5" height="6" rx="1" style="animation-delay:1.4s;animation-duration:4.9s"/>
+<rect class="janela" x="716.4" y="83.0" width="5" height="6" rx="1" style="animation-delay:0.7s;animation-duration:8.0s"/>
+<rect class="apagada" x="725.6" y="83.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="707.3" y="94.0" width="5" height="6" rx="1" style="animation-delay:1.9s;animation-duration:7.5s"/>
+<rect class="janela" x="716.4" y="94.0" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:7.7s"/>
+<rect class="janela" x="725.6" y="94.0" width="5" height="6" rx="1" style="animation-delay:4.7s;animation-duration:3.2s"/>
+<rect class="apagada" x="707.3" y="105.0" width="5" height="6" rx="1"/>
+<rect class="apagada" x="716.4" y="105.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="725.6" y="105.0" width="5" height="6" rx="1" style="animation-delay:4.3s;animation-duration:5.8s"/>
+<rect class="janela" x="707.3" y="116.0" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:7.5s"/>
+<rect class="janela" x="716.4" y="116.0" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:7.9s"/>
+<rect class="janela" x="725.6" y="116.0" width="5" height="6" rx="1" style="animation-delay:0.8s;animation-duration:6.9s"/>
+<rect class="janela" x="707.3" y="127.0" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:6.4s"/>
+<rect class="janela" x="716.4" y="127.0" width="5" height="6" rx="1" style="animation-delay:1.7s;animation-duration:6.1s"/>
+<rect class="janela" x="725.6" y="127.0" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:4.6s"/>
+<rect class="janela" x="707.3" y="138.0" width="5" height="6" rx="1" style="animation-delay:3.8s;animation-duration:7.9s"/>
+<rect class="janela" x="716.4" y="138.0" width="5" height="6" rx="1" style="animation-delay:1.0s;animation-duration:7.7s"/>
 <rect class="apagada" x="725.6" y="138.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="707.3" y="149.0" width="5" height="6" rx="1" style="animation-delay:2.2s;animation-duration:7.6s"/>
-<rect class="apagada" x="716.4" y="149.0" width="5" height="6" rx="1"/>
-<rect class="janela" x="725.6" y="149.0" width="5" height="6" rx="1" style="animation-delay:3.4s;animation-duration:6.4s"/>
-<rect class="janela" x="707.3" y="160.0" width="5" height="6" rx="1" style="animation-delay:1.6s;animation-duration:6.4s"/>
-<rect class="janela" x="716.4" y="160.0" width="5" height="6" rx="1" style="animation-delay:2.8s;animation-duration:6.3s"/>
-<rect class="janela" x="725.6" y="160.0" width="5" height="6" rx="1" style="animation-delay:4.7s;animation-duration:4.0s"/>
+<rect class="janela" x="707.3" y="149.0" width="5" height="6" rx="1" style="animation-delay:1.2s;animation-duration:3.6s"/>
+<rect class="janela" x="716.4" y="149.0" width="5" height="6" rx="1" style="animation-delay:2.0s;animation-duration:7.8s"/>
+<rect class="apagada" x="725.6" y="149.0" width="5" height="6" rx="1"/>
+<rect class="janela" x="707.3" y="160.0" width="5" height="6" rx="1" style="animation-delay:3.6s;animation-duration:3.2s"/>
+<rect class="janela" x="716.4" y="160.0" width="5" height="6" rx="1" style="animation-delay:3.7s;animation-duration:4.9s"/>
+<rect class="janela" x="725.6" y="160.0" width="5" height="6" rx="1" style="animation-delay:4.7s;animation-duration:5.6s"/>
 </g>
 <line x1="748.1913749999999" y1="176" x2="748.1913749999999" y2="20.0" style="stroke:#F2B33D;stroke-width:3"/>
 <line x1="756.1913749999999" y1="22.0" x2="695.25875" y2="22.0" style="stroke:#F2B33D;stroke-width:3"/>
@@ -400,7 +349,7 @@
 <rect x="14" y="12" width="300" height="24" rx="6" style="fill:#0F1730;opacity:.92"/>
 <circle cx="26" cy="24" r="3" style="fill:#E5534B"/><circle cx="36" cy="24" r="3" style="fill:#F2B33D"/><circle cx="46" cy="24" r="3" style="fill:#2FBF9B"/>
 <clipPath id="digita0"><rect x="58" y="14" height="20" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.000;0.125;0.244;0.246;1" values="0;0;227;227;0;0"/></rect></clipPath>
-<text x="60" y="28" clip-path="url(#digita0)" style="font-family:ui-monospace,Consolas,monospace;font-size:11px;fill:#C9F2E5">feat: +275 andares nesta semana</text>
+<text x="60" y="28" clip-path="url(#digita0)" style="font-family:ui-monospace,Consolas,monospace;font-size:11px;fill:#C9F2E5">feat: +440 andares nesta semana</text>
 <clipPath id="digita1"><rect x="58" y="14" height="20" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.250;0.375;0.494;0.496;1" values="0;0;269;269;0;0"/></rect></clipPath>
 <text x="60" y="28" clip-path="url(#digita1)" style="font-family:ui-monospace,Consolas,monospace;font-size:11px;fill:#C9F2E5">fix: janela do Python que não acendia</text>
 <clipPath id="digita2"><rect x="58" y="14" height="20" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.500;0.625;0.744;0.746;1" values="0;0;269;269;0;0"/></rect></clipPath>
@@ -411,43 +360,43 @@
 </g></g>
 <g transform="translate(0,234)">
 <rect x="32" y="96" width="300" height="280" rx="12" style="fill:var(--cartao);stroke:var(--linha)"/>
-<text x="52" y="150" style="font-size:40px">🌙</text>
-<text x="52" y="188" class="persona">Coruja do código</text>
-<text x="52" y="212" class="p suave">Pico às 23h. O melhor código nasce</text>
-<text x="52" y="229" class="p suave">depois da janta.</text>
+<text x="52" y="150" style="font-size:40px">🌤️</text>
+<text x="52" y="188" class="persona">Dev de expediente</text>
+<text x="52" y="212" class="p suave">Pico às 17h. Equilíbrio raro, quase</text>
+<text x="52" y="229" class="p suave">lendário.</text>
 <text x="52" y="262" class="rotulo">Prescrição</text>
-<text x="52" y="282" class="p">Dormir antes das 2h.</text>
-<text x="52" y="299" class="p">(Provavelmente será ignorada.)</text>
+<text x="52" y="282" class="p">Continuar assim e</text>
+<text x="52" y="299" class="p">ensinar o segredo aos colegas.</text>
 <text x="52" y="330" class="rotulo">Relógio biológico (0h → 23h)</text>
-<rect x="52" y="352.6" width="8" height="5.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="63" y="349.2" width="8" height="8.8" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="74" y="346.8" width="8" height="11.2" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="85" y="347.8" width="8" height="10.2" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="96" y="354.5" width="8" height="3.5" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="52" y="355.4" width="8" height="2.6" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="63" y="354.9" width="8" height="3.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="74" y="355.1" width="8" height="2.9" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="85" y="354.0" width="8" height="4.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="96" y="355.9" width="8" height="2.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="107" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="118" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="129" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <rect x="140" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="151" y="355.5" width="8" height="2.5" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="162" y="353.6" width="8" height="4.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="173" y="350.7" width="8" height="7.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="184" y="355.0" width="8" height="3.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="195" y="353.1" width="8" height="4.9" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="206" y="341.9" width="8" height="16.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="217" y="349.7" width="8" height="8.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="228" y="349.7" width="8" height="8.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="239" y="351.6" width="8" height="6.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="250" y="351.2" width="8" height="6.8" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="261" y="353.6" width="8" height="4.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="272" y="347.8" width="8" height="10.2" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="283" y="353.6" width="8" height="4.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="294" y="355.5" width="8" height="2.5" rx="2" style="fill:var(--suave);opacity:0.45"/>
-<rect x="305" y="340.0" width="8" height="18.0" rx="2" style="fill:#2F6FEB;opacity:1"/>
+<rect x="151" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="162" y="355.9" width="8" height="2.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="173" y="355.3" width="8" height="2.7" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="184" y="355.7" width="8" height="2.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="195" y="355.6" width="8" height="2.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="206" y="352.7" width="8" height="5.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="217" y="354.6" width="8" height="3.4" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="228" y="355.7" width="8" height="2.3" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="239" y="340.0" width="8" height="18.0" rx="2" style="fill:#2F6FEB;opacity:1"/>
+<rect x="250" y="355.0" width="8" height="3.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="261" y="355.4" width="8" height="2.6" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="272" y="355.0" width="8" height="3.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="283" y="355.9" width="8" height="2.1" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="294" y="356.0" width="8" height="2.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
+<rect x="305" y="352.0" width="8" height="6.0" rx="2" style="fill:var(--suave);opacity:0.45"/>
 <text x="360" y="112" class="rotulo">Contribuições no ano</text>
-<text x="360" y="136" class="valor">1.633</text>
-<text x="520" y="134" class="p suave">≈ 816 cafés consumidos (ciência duvidosa).</text>
+<text x="360" y="136" class="valor">1.798</text>
+<text x="520" y="134" class="p suave">≈ 899 cafés consumidos (ciência duvidosa).</text>
 <text x="360" y="158" class="rotulo">Sequência atual</text>
-<text x="360" y="182" class="valor">20 dias</text>
+<text x="360" y="182" class="valor">21 dias</text>
 <text x="520" y="180" class="p suave">O hábito já está criando raízes. Recorde: 21.</text>
 <text x="360" y="204" class="rotulo">Estrelas recebidas</text>
 <text x="360" y="228" class="valor">0</text>
@@ -459,8 +408,8 @@
 <text x="360" y="320" class="valor">1 ano</text>
 <text x="520" y="318" class="p suave">A jornada só começou.</text>
 <text x="360" y="342" class="rotulo">Dia favorito</text>
-<text x="360" y="366" class="valor">segunda</text>
-<text x="520" y="364" class="p suave">Começa a semana com tudo.</text>
+<text x="360" y="366" class="valor">terça</text>
+<text x="520" y="364" class="p suave">Produtividade no meio da semana.</text>
 <rect x="32" y="396" width="776" height="92" rx="12" style="fill:var(--cartao);stroke:var(--linha)"/>
 <text x="52" y="428" class="t" style="font-weight:700">Linguagens mais usadas</text>
 <text x="788" y="428" class="p suave" text-anchor="end">Python: Indentação é estilo de vida.</text>
